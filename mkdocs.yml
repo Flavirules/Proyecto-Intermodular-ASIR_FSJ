@@ -1,4 +1,6 @@
 site_name: Proyecto Intermodular ASIR - Cursos de Cocina
+theme:
+  name: readthedocs
 
 nav:
   - Inicio: index.md
